@@ -1,0 +1,66 @@
+{
+  "edition": "2026-12-15",
+  "scope": "INDSRO website. The project guidelines take precedence over general reference examples.",
+  "palette": {
+    "canvas": "#010101",
+    "text": "#FFFFFF",
+    "paper": "#F1F0EA",
+    "mutedDark": "#B0B0A9",
+    "mutedLight": "#565654",
+    "dividerDark": "#383838",
+    "dividerLight": "#C8C8C2"
+  },
+  "typography": {
+    "family": "Helvetica Now Display, Helvetica Neue, Helvetica, Arial, sans-serif",
+    "bodyPx": 16,
+    "primaryH1Desktop": "clamp(4.5rem, 8.12vw, 10rem)",
+    "primaryH1Mobile": "clamp(2.45rem, 12.05vw, 4.8rem)",
+    "h2Desktop": "clamp(2.7rem, 4.9vw, 5.5rem)",
+    "note": "System fallback is active; commercial webfont files are not included.",
+    "h2Mobile": "clamp(2.1rem, 9.8vw, 3rem)"
+  },
+  "layout": {
+    "gutterDesktopPx": 28,
+    "gutterMobilePx": 20,
+    "gutterWidePx": 40,
+    "mobileMaxPx": 820,
+    "compactDesktopMaxPx": 1050,
+    "wideMinPx": 1800,
+    "headerDesktopPx": 84,
+    "headerMobilePx": 72,
+    "headerWidePx": 96,
+    "sectionPaddingMobilePx": 66,
+    "sectionPaddingDesktop": "clamp(84px, 8vw, 150px)",
+    "phoneHeroMaxPx": 650,
+    "compactGutterBelow361Px": 16
+  },
+  "motion": {
+    "easeOutCubic": [
+      0.215,
+      0.61,
+      0.355,
+      1
+    ],
+    "linkFeedbackMs": 300,
+    "domainLabelShiftMs": 500,
+    "domainLabelShiftPx": 8,
+    "reducedMotion": "Transitions and animations disabled; smooth scroll becomes instant."
+  },
+  "constraints": {
+    "domains": [
+      "Land",
+      "Air",
+      "Sea"
+    ],
+    "logo": "Preserve original geometry and lettering; use supplied monochrome variants.",
+    "imagery": "One monochrome still at most per page. Six original-site images in total.",
+    "contactAndEnquiryFeatures": false,
+    "autoplay": false,
+    "parallax": false,
+    "textScramble": false,
+    "decorativeCounters": false,
+    "referenceYellowAccentInUse": false
+  },
+  "sourceOfTruth": "../dist/assets/site.css",
+  "note": "The runtime stylesheet is authoritative, including all component and media-query overrides."
+}

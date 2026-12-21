@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "/": "Defence and aerospace engineering",
+    "/land-air-sea/": "Land, Air and Sea",
+    "/land/": "Land",
+    "/air/": "Air",
+    "/sea/": "Sea",
+    "/manufacturing/": "Manufacturing",
+    "/industrial-network/": "Industrial network",
+    "/defence-technologies/": "Engineering",
+    "/research/": "Applied research",
+    "/innovation-centre/": "Innovation Centre",
+    "/students/": "Students and internships",
+    "/publications/": "Publications",
+    "/about-us/": "About INDSRO",
+    "/leadership/": "Leadership and team",
+    "/vision-2029/": "Vision 2029",
+    "/newsroom/": "Newsroom",
+    "/privacy/": "Privacy",
+    "/terms/": "Terms of use",
+    "/credits/": "Image credits"
+  },
+  "redirects": {
+    "/engineering-services/": "/defence-technologies/#services",
+    "/indigenisation/": "/defence-technologies/#indigenisation",
+    "/cookies/": "/privacy/"
+  }
+}
